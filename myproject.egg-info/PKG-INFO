@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: myproject
+Version: 0.1.0
+Summary: Package pour la partie 2 du projet python
+Author-email: Jeanne Pezet <jeanne.pezet@etu.sorbonne-universite.fr>
+Requires-Python: <3.15,>=3.10
+Requires-Dist: matplotlib>=3.10.7
+Requires-Dist: pandas>=2.3.3
+Requires-Dist: seaborn>=0.13.2
